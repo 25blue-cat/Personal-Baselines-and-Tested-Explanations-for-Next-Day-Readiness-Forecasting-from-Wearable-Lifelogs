@@ -1,0 +1,17 @@
+# Required
+numpy
+pandas
+pyarrow            # parquet files
+openpyxl           # participant-overview.xlsx
+scikit-learn
+matplotlib
+ipython
+jupyter
+
+# Optional (skipped with a message if missing)
+duckdb             # SQL engine in 02 (falls back to SQLite)
+lightgbm           # model in 04, comparison model in 05
+xgboost            # model in 04
+shap               # extra check of TreeSHAP in 05
+statsmodels        # mixed-model check in EDA/4
+jinja2             # styled tables in notebook output
