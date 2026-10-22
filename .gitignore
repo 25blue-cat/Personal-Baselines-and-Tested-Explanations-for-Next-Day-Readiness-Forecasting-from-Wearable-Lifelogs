@@ -20,3 +20,6 @@ __pycache__/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Paper source (kept locally, not in the repository)
+07_paper_latex.ipynb

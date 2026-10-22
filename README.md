@@ -20,8 +20,7 @@ Main results (test set, 392 days of 16 participants): Random Forest reached an M
 | `EDA/4_Statistical_Analysis_RQ1.ipynb` | ICC, permutation tests, within-participant regression; answer to RQ1 |
 | `04_models_rq2.ipynb` | Baselines, ten models, time-ordered cross-validation, locked configuration, test results (RQ2) |
 | `05_explanations_rq3.ipynb` | Five explanation methods with self-tests, deletion, stability, leave-one-participant-out (RQ3) |
-| `06_figures_tables.ipynb` | Figures and LaTeX tables at paper size (reads only `results/`) |
-| `07_paper_latex.ipynb` | Paper source and an automatic check of every number quoted in the paper |
+| `06_figures_tables.ipynb` | Figures and tables at paper size (reads only `results/`) |
 | `src/style.py` | Shared plotting style |
 
 Notebook outputs are cleared. Running the notebooks creates the following folders (not tracked by git):
@@ -32,7 +31,6 @@ Notebook outputs are cleared. Running the notebooks creates the following folder
 | `sql/02_features.sql` | `02` | The SQL statements actually run (re-used by `04` for a sensitivity analysis) |
 | `results/` | all notebooks | Result tables (CSV), including the cleaning log `table_cleaning_log.csv`, the feature dictionary `table_02_0_feature_dictionary.csv`, the locked RQ2 configuration `rq2_locked_config.json` and the LaTeX blocks of the paper's figures and tables |
 | `figs/` | all notebooks | All figures; `figs/paper/` holds the paper versions (PNG and PDF) |
-| `paper/`, `paper_overleaf.zip` | `07` | The assembled paper for Overleaf |
 
 ## Data
 
@@ -61,7 +59,6 @@ Run the notebooks in this order (each one checks the MD5 hashes of its inputs ag
 4. `04_models_rq2.ipynb`
 5. `05_explanations_rq3.ipynb` (the slowest step: KernelSHAP and the stability test take about 15 minutes or more)
 6. `06_figures_tables.ipynb`
-7. `07_paper_latex.ipynb` (writes `paper/` and `paper_overleaf.zip`; the ACM template files `acmart.cls` and `ACM-Reference-Format.bst` are copied from a `LaTeX-Templates/` folder next to the project if present)
 
 The 21:00 data cut-off sensitivity analysis in `04_models_rq2` needs a second copy of the project run with `CUTOFF_HOUR = 21`; the notebook explains how, and skips the analysis if the file is missing.
 
@@ -69,7 +66,7 @@ The 21:00 data cut-off sensitivity analysis in `04_models_rq2` needs a second co
 
 ## Notes
 
-- An internal report notebook (`03`) is not part of the pipeline and is not included; the numbering of the remaining notebooks is kept.
+- An internal report notebook (`03`) and the notebook holding the paper's LaTeX source (`07`) are not included; the numbering of the remaining notebooks is kept.
 - All selection steps (model, hyperparameters, target encoding, feature removal) use time-ordered cross-validation inside the development set; the configuration is written to `results/rq2_locked_config.json` before the test set is scored once.
 - Confidence intervals use a participant-level bootstrap (1,000 resamples) and exact sign-flip tests over the 16 participants.
 
