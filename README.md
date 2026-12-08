@@ -1,6 +1,6 @@
 # Personal Baselines and Tested Explanations for Next-Day Readiness Forecasting from Wearable Lifelogs
 
-Code for the paper submitted to ICIIT 2027. The study forecasts next-morning self-reported readiness (0–10) from Fitbit data, training diaries and wellness forms in [PMData](https://datasets.simula.no/pmdata/) (16 participants, November 2019 – March 2020), and asks three questions:
+Code for the paper submitted to TAIMMA 2027 (Springer LNCS). The study forecasts next-morning self-reported readiness (0–10) from Fitbit data, training diaries and wellness forms in [PMData](https://datasets.simula.no/pmdata/) (16 participants, November 2019 – March 2020), and asks three questions:
 
 - **RQ1** How much of next-day readiness is a stable difference between people, and which daily factors go with it within people?
 - **RQ2** Which of ten regressors forecasts best under a time-ordered split within each participant, and does it beat persistence and the participant's running mean?
@@ -20,7 +20,7 @@ Main results (test set, 392 days of 16 participants): Random Forest reached an M
 | `EDA/4_Statistical_Analysis_RQ1.ipynb` | ICC, permutation tests, within-participant regression; answer to RQ1 |
 | `04_models_rq2.ipynb` | Baselines, ten models, time-ordered cross-validation, locked configuration, test results (RQ2) |
 | `05_explanations_rq3.ipynb` | Five explanation methods with self-tests, deletion, stability, leave-one-participant-out (RQ3) |
-| `06_figures_tables.ipynb` | Figures and tables at paper size (reads only `results/`) |
+| `06_figures_tables.ipynb` | Figures and tables at LNCS paper size (reads only `results/`) |
 | `src/style.py` | Shared plotting style |
 
 Notebook outputs are cleared. Running the notebooks creates the following folders (not tracked by git):
